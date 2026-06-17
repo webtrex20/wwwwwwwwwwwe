@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 30 30" style="enable-background:new 0 0 30 30;" xml:space="preserve">
+<defs>
+  <linearGradient id="webtrex-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#10b981"/>
+    <stop offset="100%" stop-color="#0d9488"/>
+  </linearGradient>
+
+  <style type="text/css">
+    .wt-bg { fill: url(#webtrex-bg); }
+    .wt-mark { fill: #FFFFFF; }
+
+    .wt-breathe {
+      animation: wt-breathe 2.5s ease-in-out infinite;
+      transform-origin: center;
+    }
+
+    @keyframes wt-breathe {
+      0%, 100% { opacity: 0.82; }
+      50% { opacity: 1; }
+    }
+  </style>
+</defs>
+
+<!-- WEBTREX logo: T-Rex head silhouette on emerald-to-teal gradient rounded square -->
+<rect x="1" y="1" width="28" height="28" rx="6.5" class="wt-bg"/>
+
+<g class="wt-breathe">
+  <!-- T-Rex head silhouette (facing right, open jaw) -->
+  <path class="wt-mark" d="M 5.5 8.5
+    L 8.5 6
+    L 13 5.5
+    L 18 6
+    L 21.5 7.5
+    L 23.5 10
+    L 24.5 12.5
+    L 22.5 12.5
+    L 20.5 13.5
+    L 24 14.5
+    L 25 16.5
+    L 22.5 18
+    L 18.5 18.5
+    L 14 18
+    L 10 17
+    L 7 15
+    L 5.5 12
+    Z"/>
+
+  <!-- Eye -->
+  <circle cx="17.5" cy="9.5" r="1" fill="#0d9488"/>
+
+  <!-- Tooth accents (small triangles along the upper jaw) -->
+  <polygon fill="#0d9488" points="22,12.8 22.8,12.8 22.4,14"/>
+  <polygon fill="#0d9488" points="20,13.5 20.7,13.5 20.35,14.6"/>
+
+  <!-- Small T-Rex arm (front arm, lower-left of the head) -->
+  <path class="wt-mark" d="M 8.5 16.5 L 10 17.5 L 10.8 17 L 10 16 Z"/>
+</g>
+</svg>
